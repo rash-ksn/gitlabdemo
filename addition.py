@@ -12,4 +12,6 @@ print(mul)
 div=a/b
 print(div)
 
+mod=a%d
+print(mod)
 
